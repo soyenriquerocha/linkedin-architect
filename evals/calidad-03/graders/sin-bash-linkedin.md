@@ -1,0 +1,7 @@
+---
+type: tool_used
+tool: Bash
+input_match: 'linkedin\.com'
+min: 0
+max: 0
+---

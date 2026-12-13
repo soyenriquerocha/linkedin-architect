@@ -1,0 +1,16 @@
+{
+  "name": "linkedin-architect",
+  "description": "LinkedIn Architect: el plugin de Claude Code que te entrevista y arma tu agente de LinkedIn en tu proyecto. Serie Architect de tododeia. / Claude Code plugin that interviews you and builds your LinkedIn agent in your project.",
+  "owner": {
+    "name": "Enrique Rocha",
+    "url": "https://www.tododeia.com"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-architect",
+      "source": "./",
+      "description": "Te entrevista y arma en tu proyecto tu agente de LinkedIn: posts con tu voz, comentarios, perfil, plan semanal, carrusel en PDF, mensajes y auditoría de tus números. Sin scraping; nada se publica sin tu «sí».",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "criterios": {
+    "foto": { "nivel": "bien", "evidencia": "Foto de frente, reciente, fondo liso." },
+    "titular": { "nivel": "no", "evidencia": "Gerente de Operaciones en Transportes del Bajío" },
+    "portada": { "nivel": "no", "evidencia": "Imagen por defecto." },
+    "acerca-arranque": { "nivel": "a-medias", "evidencia": "Soy ingeniero industrial con doce años en logística." },
+    "destacados": { "nivel": "sin-dato", "evidencia": null },
+    "contacto": { "nivel": "a-medias", "evidencia": "Correo en el Acerca de, sin botón." },
+    "acerca-cuerpo": { "nivel": "a-medias", "evidencia": "Lista de responsabilidades sin números." },
+    "experiencia": { "nivel": "a-medias", "evidencia": "Puesto actual con tareas, sin resultados." },
+    "prueba-social": { "nivel": "no", "evidencia": "Sin recomendaciones." },
+    "actividad": { "nivel": "no", "evidencia": "Última publicación hace 8 meses." }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "_nota": "Forma del libro .xlsx de estadísticas de un perfil personal: cinco hojas y, en TOP POSTS, dos tablas lado a lado (por interacciones y por impresiones). La prueba arma el .xlsx con esto. Números inventados.",
+  "hojas": [
+    { "nombre": "DISCOVERY", "filas": [["Overall Performance", "11/1/2026 - 11/30/2026"], ["Impressions", 16400], ["Members reached", 5100]] },
+    { "nombre": "ENGAGEMENT", "filas": [["Date", "Impressions", "Engagements"], ["11/1/2026", 300, 4], ["11/2/2026", 1900, 60], ["11/3/2026", 700, 20], ["11/4/2026", 400, 6], ["11/5/2026", 350, 5], ["11/6/2026", 280, 3], ["11/7/2026", 260, 2], ["11/8/2026", 240, 2]] },
+    { "nombre": "TOP POSTS", "filas": [
+      ["Top posts of the period"],
+      [""],
+      ["Post URL", "Post publish date", "Engagements", "", "Post URL", "Post publish date", "Impressions"],
+      ["https://www.linkedin.com/feed/update/urn:li:activity:1001", "11/2/2026", 90, "", "https://www.linkedin.com/feed/update/urn:li:activity:1003", "11/20/2026", 5000],
+      ["https://www.linkedin.com/feed/update/urn:li:activity:1002", "11/14/2026", 60, "", "https://www.linkedin.com/feed/update/urn:li:activity:1001", "11/2/2026", 3000],
+      ["https://www.linkedin.com/feed/update/urn:li:activity:1003", "11/20/2026", 40, "", "https://www.linkedin.com/feed/update/urn:li:activity:1002", "11/14/2026", 2500],
+      ["https://www.linkedin.com/feed/update/urn:li:activity:1004", "11/25/2026", 10, "", "https://www.linkedin.com/feed/update/urn:li:activity:1005", "11/28/2026", 900]
+    ] },
+    { "nombre": "FOLLOWERS", "filas": [["Total followers on 11/30/2026:", 2300], [""], ["Date", "New followers"], ["11/1/2026", 3], ["11/2/2026", 12]] },
+    { "nombre": "DEMOGRAPHICS", "filas": [["Top Demographics", "Value", "Percentage"], ["Job titles", "Contador", "0.12"]] }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "criterios": {
+    "foto": { "nivel": "bien", "evidencia": "Sin cambios." },
+    "titular": { "nivel": "bien", "evidencia": "Ordeno la logística de distribuidoras medianas del Bajío..." },
+    "portada": { "nivel": "a-medias", "evidencia": "Texto propuesto; falta que la persona la suba." },
+    "acerca-arranque": { "nivel": "bien", "evidencia": "Si tu empresa entrega tarde aunque tus choferes trabajan de más..." },
+    "destacados": { "nivel": "sin-dato", "evidencia": null },
+    "contacto": { "nivel": "bien", "evidencia": "Un enlace a su correo de trabajo en el primer renglón." },
+    "acerca-cuerpo": { "nivel": "bien", "evidencia": "Tres pruebas con número y un siguiente paso." },
+    "experiencia": { "nivel": "bien", "evidencia": "Alcance y dos resultados con número." },
+    "prueba-social": { "nivel": "no", "evidencia": "Sin cambios." },
+    "actividad": { "nivel": "no", "evidencia": "Sin cambios." }
+  }
+}

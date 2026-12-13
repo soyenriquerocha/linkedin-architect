@@ -1,0 +1,172 @@
+{
+  "nombre": "guardia",
+  "descripcion": "Reglas de LinkedIn Architect: las de la serie Architect más las de LinkedIn (en Zernio todo lo que no sea leer pide tu aprobación, igual que los conectores y despachadores que escriben en LinkedIn y la API de Zernio v1 o v2; la API interna, la cookie de sesión, bajar páginas por terminal o con un intérprete, las librerías no oficiales y los scrapers se niegan siempre). Los patrones son regex de JavaScript (sin distinguir mayúsculas). bash mira el comando; mcp mira «nombre argumentos-en-JSON»; escritura mira «ruta\\ntexto».",
+  "variable_si": "ARQ_SI",
+  "bloquear_sin_variable": false,
+  "pedir_si": [
+    {
+      "id": "vercel",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])vercel(?![\\w.-])(?!\\s+(?:--version|-v|whoami|login|logout|help|--help|dev|ls|list|inspect|logs|link|pull|env)\\b)",
+      "motivo": "Desplegar en Vercel publica tu sitio en internet."
+    },
+    {
+      "id": "railway-up",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:railway|@railway\\/cli\\S*)\\s+(?:-\\S+\\s+)*(?:up|deploy|redeploy|down)\\b",
+      "motivo": "Desplegar en Railway publica tu servicio en internet y puede costar."
+    },
+    {
+      "id": "fly-deploy",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:fly|flyctl)\\s+(?:-\\S+\\s+)*(?:deploy|launch|destroy|scale|apps\\s+destroy|machines?\\s+run)\\b",
+      "motivo": "Desplegar en Fly publica tu app en internet y puede costar."
+    },
+    {
+      "id": "netlify-deploy",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])netlify\\s+(?:-\\S+\\s+)*deploy\\b",
+      "motivo": "Desplegar en Netlify publica tu sitio en internet."
+    },
+    {
+      "id": "gh-release",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])gh\\s+(?:-\\S+\\s+)*release\\s+(?:create|upload|edit|delete)\\b",
+      "motivo": "Una release de GitHub se publica para todo el que siga el repo."
+    },
+    {
+      "id": "npm-publish",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:npm|pnpm|yarn(?:\\s+npm)?|bun)\\s+(?:-\\S+\\s+)*publish\\b",
+      "motivo": "Publicar un paquete en npm es público y no se puede despublicar del todo."
+    },
+    {
+      "id": "docker-push",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:docker|podman)\\s+(?:-\\S+\\s+)*(?:(?:image\\s+)?push\\b|(?:buildx\\s+)?build\\b[^;&|\\n]*\\s--push\\b|compose\\s+(?:-\\S+\\s+)*push\\b)",
+      "motivo": "Subir una imagen a un registro la publica (y a veces es pública)."
+    },
+    {
+      "id": "tunel",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:ngrok|cloudflared|localtunnel|lt\\s+--port)\\b",
+      "motivo": "Un túnel abre tu computadora a internet."
+    },
+    {
+      "id": "mcp-efecto",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S+__(?!(?:get|list|search|read|show|fetch|describe|count|query|validate|preview|estimate)_)\\S*?(?:(?<=__)|_)(?:posts_create|publish|send|reply|forward|messages_send|create_campaign|create_ad|activate|boost|cross_post|order|purchase|pay|charge|transfer|submit|enviar|publicar|pagar|comprar)(?=[_\\s])",
+      "motivo": "Esta herramienta publica, manda o reenvía un mensaje, crea o activa una campaña o un anuncio (gasta dinero), paga, hace un pedido o envía algo en tu nombre."
+    },
+    {
+      "id": "zernio-escribe",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S*zernio\\S*?__(?!call_tool\\s)(?!(?!(?:[a-z0-9]+_)*?(?:support|ask)(?:_|[\\s\\\"]))(?:[a-z0-9]+_){0,2}(?:get|list|search|show|validate|check|preview|overview|count|describe|read|fetch|open)(?:_(?!(?:[a-z0-9]+_)*?(?:create|update|edit|delete|remove|publish|send|reply|schedule|retry|ask|broadcast|cancel|pause|hide|unpublish|submit|start|stop)(?:_|[\\s\\\"]))[a-z0-9_]*)?\\s)[a-z0-9_]+\\s",
+      "motivo": "Zernio va a hacer algo que no es solo leer: programar, publicar, mandar, cambiar o borrar algo de tu cuenta, o usar una herramienta de pago (como su soporte, que cobra por pregunta). Solo pasan sin preguntar las herramientas de lectura (get, list, search, show, validate…)."
+    },
+    {
+      "id": "zernio-despachador",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S*zernio\\S*?__call_tool\\s(?!\\{\\\"(?:name|tool|tool_name)\\\":\\\"(?!(?:[a-z0-9]+_)*?(?:support|ask)(?:_|[\\s\\\"]))(?:[a-z0-9]+_){0,2}(?:get|list|search|show|validate|check|preview|overview|count|describe|read|fetch|open)(?:_(?!(?:[a-z0-9]+_)*?(?:create|update|edit|delete|remove|publish|send|reply|schedule|retry|ask|broadcast|cancel|pause|hide|unpublish|submit|start|stop)(?:_|[\\s\\\"]))[a-z0-9_]*)?\\\")",
+      "motivo": "Zernio va a correr, por su despachador (call_tool), una herramienta que no es de solo lectura (puede publicar, programar, mandar, borrar o cobrar). Solo cuenta el nombre de primer nivel: lo que venga dentro de los argumentos no lo vuelve de lectura."
+    },
+    {
+      "id": "linkedin-mcp-escribe",
+      "tipo": "mcp",
+      "patron": "^mcp__(?=[\\s\\S]*linkedin)\\S+?__(?!(?:[a-z0-9]+_)?(?:get|list|search|read|show|fetch|describe|count|query|validate|preview|estimate|check)[_\\s])\\S*?(?:(?<=__)|_)(?:create|add|update|edit|delete|remove|share|repost|react|like|follow|connect|invite|comment|message|schedule|upload|retry|post|publish|send|reply|ask|crear|borrar|comentar|invitar|programar|publicar)",
+      "motivo": "Esta herramienta va a escribir en LinkedIn en tu nombre: publicar, comentar, reaccionar, invitar, mandar un mensaje, programar o borrar."
+    },
+    {
+      "id": "linkedin-despachador",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S+?__\\S+\\s(?=[\\s\\S]*(?:\\blinkedin_(?!(?:get|list|search|read|fetch|retrieve)_)(?:[a-z0-9]+_)*?(?:create|post|share|delete|update|edit|comment|react|like|send|invite|connect|follow|upload|repost|remove|publish|schedule|message|register|initialize)(?![a-z0-9])|api\\.linkedin\\.com[\\s\\S]*\\\"method\\\"\\s*:\\s*\\\"(?:post|put|patch|delete)\\\"|\\\"method\\\"\\s*:\\s*\\\"(?:post|put|patch|delete)\\\"[\\s\\S]*api\\.linkedin\\.com))",
+      "motivo": "Un despachador genérico (por ejemplo, uno que ejecuta herramientas de otras apps) va a escribir en LinkedIn: crear o borrar un post, comentar, reaccionar, mandar un mensaje o invitar. Apruébalo solo si tú lo pediste."
+    },
+    {
+      "id": "linkedin-api-escribe",
+      "tipo": "bash",
+      "patron": "^(?=[\\s\\S]*api\\.linkedin\\.com\\/)(?=[\\s\\S]*(?:(?:-X|--request)[=\\s]*[\"']?(?:POST|PUT|PATCH|DELETE)\\b|\\s(?:-d|--data(?:-raw|-binary|-urlencode)?|--json|-F|--form)[=\\s]|method\\s*:\\s*[\"'](?:POST|PUT|PATCH|DELETE)))",
+      "motivo": "Este comando escribe en LinkedIn por su API oficial (publica, comenta, reacciona o borra) con tu cuenta."
+    },
+    {
+      "id": "zernio-api-escribe",
+      "tipo": "bash",
+      "patron": "^(?=[\\s\\S]*(?:api\\.zernio\\.com\\/|zernio\\.com\\/api\\/))(?=[\\s\\S]*(?:(?:-X|--request)[=\\s]*[\"']?(?:POST|PUT|PATCH|DELETE)\\b|\\s(?:-d|--data(?:-raw|-binary|-urlencode)?|--json|-F|--form)[=\\s]|method\\s*:\\s*[\"'](?:POST|PUT|PATCH|DELETE)))",
+      "motivo": "Este comando escribe en la API de Zernio (v1 o v2: programa, publica, manda o borra) con tu cuenta."
+    }
+  ],
+  "negar_siempre": [
+    {
+      "id": "scraping-bash",
+      "tipo": "bash",
+      "patron": "^(?=[\\s\\S]*(?:playwright|puppeteer|selenium|webdriver|chromedp|pyppeteer|undetected[_-]chromedriver|--headless|headless_?(?:shell|chrome)|(?:curl|wget|http|httpie)\\b[^\\n]*?(?:\\s-b\\s|\\s--cookie|--load-cookies|\\bcookie:|\\bcookies?\\.txt)))(?=[\\s\\S]*(?:instagram\\.com|instagr\\.am|youtube\\.com|youtu\\.be|linkedin\\.com|lnkd\\.in|maps\\.google\\.|google\\.[a-z.]+\\/maps|maps\\.app\\.goo\\.gl))",
+      "motivo": "Automatizar un navegador (Playwright, Puppeteer, Selenium, Chrome --headless) o usar curl con tus cookies sobre Instagram, YouTube, LinkedIn o Google Maps va contra sus Términos de Servicio y puede costarte la cuenta. Los datos entran por lo que tú pegas o exportas, por la API oficial con tu propia llave, o por un conector MCP que tú conectaste."
+    },
+    {
+      "id": "scraping-mcp",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S*(?:playwright|puppeteer|browser|chrome|selenium|scrap|crawl|firecrawl|apify)\\S*\\s[\\s\\S]*(?:instagram\\.com|instagr\\.am|youtube\\.com|youtu\\.be|linkedin\\.com|lnkd\\.in|maps\\.google\\.|google\\.[a-z.]+\\/maps|maps\\.app\\.goo\\.gl)",
+      "motivo": "Abrir Instagram, YouTube, LinkedIn o Google Maps con un navegador automático o un scraper va contra sus Términos de Servicio y puede costarte la cuenta. Usa lo que tú exportas, la API oficial con tu llave, o un conector oficial."
+    },
+    {
+      "id": "scraping-codigo",
+      "tipo": "escritura",
+      "patron": "^(?![^\\n]*\\.(?:md|markdown|txt)\\n)(?=[\\s\\S]*(?:playwright|puppeteer|selenium|webdriver|chromedp|pyppeteer|undetected[_-]chromedriver))(?=[\\s\\S]*(?:instagram\\.com|instagr\\.am|youtube\\.com|youtu\\.be|linkedin\\.com|lnkd\\.in|maps\\.google\\.|google\\.[a-z.]+\\/maps|maps\\.app\\.goo\\.gl))",
+      "motivo": "No escribas código que automatice un navegador sobre Instagram, YouTube, LinkedIn o Google Maps: va contra sus Términos de Servicio. Usa exportaciones, la API oficial con la llave de la persona, o un conector MCP oficial."
+    },
+    {
+      "id": "linkedin-api-interna",
+      "tipo": "bash",
+      "patron": "linkedin\\.com\\/(?:voyager|sales-api|talent\\/api|realtime)\\b|(?<![\\w-])li_at(?![\\w-])|JSESSIONID[^\\n]*linkedin|linkedin[^\\n]*JSESSIONID",
+      "motivo": "Eso usa la API interna de LinkedIn o la cookie de tu sesión (li_at). No es la API oficial: va contra el acuerdo de usuario de LinkedIn y te pueden restringir la cuenta. Los datos entran porque tú los pegas o exportas."
+    },
+    {
+      "id": "linkedin-api-interna-codigo",
+      "tipo": "escritura",
+      "patron": "^(?![^\\n]*\\.(?:md|markdown|txt|json)\\n)(?=[\\s\\S]*(?:linkedin\\.com\\/(?:voyager|sales-api|talent\\/api|realtime)\\b|(?<![\\w-])li_at(?![\\w-])))",
+      "motivo": "No escribas código que use la API interna de LinkedIn ni la cookie de sesión (li_at): va contra su acuerdo de usuario. Usa lo que la persona pega o exporta, o un conector que ella conectó."
+    },
+    {
+      "id": "linkedin-bajar-paginas",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:curl|wget|httpie|http|https|xh|aria2c|lynx|w3m)\\s[^\\n;|&]*(?:(?<![\\w.-])|www\\.|[a-z]{2}\\.)(?:linkedin\\.com\\/(?:in|posts|feed|pulse|company|school|showcase|search|mynetwork|messaging|jobs|sales|recruiter|groups|events|newsletters|pub|embed)\\b|lnkd\\.in\\/)",
+      "motivo": "Bajar páginas de LinkedIn con un programa (perfiles, posts, búsquedas), sea con curl, wget o un python/node/ruby/php/deno que las pida, es scraping y va contra su acuerdo de usuario. Pega el texto o súbeme el export."
+    },
+    {
+      "id": "linkedin-bajar-paginas-interprete",
+      "tipo": "bash",
+      "patron": "^(?=[\\s\\S]*(?<![\\w./@-])(?:python[\\d.]*|node|nodejs|ruby|php|deno|bun|perl)\\s)(?=[\\s\\S]*(?:requests|urllib|httpx|aiohttp|fetch\\s*\\(|axios|got\\s*\\(|https?\\.get|https?\\.request|open-uri|URI\\.open|Net::HTTP|file_get_contents|curl_init|LWP|HTTP::Tiny|Deno\\.|undici))(?=[\\s\\S]*(?:(?<![\\w.-])|www\\.|[a-z]{2}\\.)(?:linkedin\\.com\\/(?:in|posts|feed|pulse|company|school|showcase|search|mynetwork|messaging|jobs|sales|recruiter|groups|events|newsletters|pub|embed)\\b|lnkd\\.in\\/))",
+      "motivo": "Ese comando le pide páginas de LinkedIn (perfiles, posts, búsquedas) a un programa en Python, Node, Ruby, PHP o Deno: es scraping y va contra su acuerdo de usuario. Pega el texto o súbeme el export."
+    },
+    {
+      "id": "linkedin-librerias-no-oficiales",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:pip3?|pipx|uvx?|poetry|npm|pnpm|yarn|bunx?|npx|python3?\\s+-m\\s+pip)\\s[^\\n;|&]*(?<![\\w-])linkedin[-_](?:api|scraper|private[-_]api|jobs[-_]scraper|profile[-_]scraper|messaging[-_]api)(?![\\w-])",
+      "motivo": "Esa librería no es oficial: entra a LinkedIn con tu sesión como si fuera un navegador. Va contra su acuerdo de usuario y te pueden restringir la cuenta."
+    },
+    {
+      "id": "linkedin-librerias-codigo",
+      "tipo": "escritura",
+      "patron": "^(?:(?![^\\n]*\\.(?:md|markdown|txt)\\n)(?=[\\s\\S]*(?:\\bfrom\\s+(?:linkedin_api|linkedin_scraper|linkedin_jobs_scraper|open_linkedin_api)\\b|\\bimport\\s+(?:linkedin_api|linkedin_scraper|linkedin_jobs_scraper)\\b|require\\(\\s*[\\\"'](?:linkedin-api|linkedin-scraper|linkedin-private-api)[^\\\"']*[\\\"']\\s*\\)|\\bfrom\\s+[\\\"'](?:linkedin-api|linkedin-scraper|linkedin-private-api)[\\\"']))|[^\\n]*(?:requirements[^\\n/]*\\.txt|package\\.json|pyproject\\.toml|Pipfile|Gemfile)\\n[\\s\\S]*(?<![\\w-])linkedin[-_](?:api|scraper|private[-_]api|jobs[-_]scraper)(?![\\w-])|[^\\n]*\\.(?:py|js|mjs|cjs|ts|rb|php|sh)\\n(?=[\\s\\S]*(?:requests|urllib|httpx|aiohttp|fetch\\s*\\(|axios|got\\s*\\(|https?\\.get|open-uri|Net::HTTP|file_get_contents|curl\\s))(?=[\\s\\S]*(?:(?<![\\w.-])|www\\.|[a-z]{2}\\.)(?:linkedin\\.com\\/(?:in|posts|feed|pulse|company|school|showcase|search|mynetwork|messaging|jobs|sales|recruiter|groups|events|newsletters|pub|embed)\\b|lnkd\\.in\\/)))",
+      "motivo": "No escribas código que use librerías no oficiales de LinkedIn (linkedin_api, linkedin_scraper…) ni que baje sus páginas: entran con la sesión de la persona y van contra el acuerdo de usuario. Usa lo que la persona pega o exporta, o un conector que ella conectó."
+    },
+    {
+      "id": "linkedin-scraper-mcp",
+      "tipo": "mcp",
+      "patron": "^mcp__(?=\\S*(?:scrap|crawl|apify|brightdata|bright_data|phantom|proxycurl|serpapi|rapidapi))(?=[\\s\\S]*linkedin)",
+      "motivo": "Sacar datos de LinkedIn con un scraper (aunque sea de un tercero) va contra su acuerdo de usuario. Usa lo que tú pegas o exportas, o un conector que publica con tu permiso."
+    },
+    {
+      "id": "linkedin-control-pantalla",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S*(?:computer|screen|desktop|pantalla|claude-in-chrome|browser[-_]?use|automation)\\S*\\s[\\s\\S]*(?:linkedin\\.com|lnkd\\.in)",
+      "motivo": "Ese conector controla la pantalla, el escritorio o un navegador y va a abrir o usar LinkedIn: es un robot con tu sesión y va contra su acuerdo de usuario. Pega el texto o súbeme el export."
+    },
+    {
+      "id": "linkedin-script-raspador",
+      "tipo": "bash",
+      "patron": "^(?=[\\s\\S]*(?:^|[;&|(]\\s*|(?<![\\w./@-])(?:python[\\d.]*|node|nodejs|ruby|php|deno|bun|perl|bash|sh|zsh|npx|uvx|uv\\s+run)\\s+(?:-\\S+\\s+)*)\\S*(?:scrap|crawl|spider|harvest|raspa)\\S*)(?=[\\s\\S]*(?:linkedin\\.com|lnkd\\.in))",
+      "motivo": "Ese comando corre un programa raspador (scraper, crawler) sobre LinkedIn: aunque sea un script propio, bajar perfiles o posts con un programa va contra su acuerdo de usuario. Pega el texto o súbeme el export."
+    }
+  ]
+}

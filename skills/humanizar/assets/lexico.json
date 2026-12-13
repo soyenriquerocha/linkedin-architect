@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "idioma": "es-LATAM",
+  "nota": "Léxico base de humanizar. peso: 1 relleno tolerable, 2 frase hecha, 3 marca casi segura de texto automático. accion: quitar | cambiar (con por) | marcar. seguro: true solo si quitarla o cambiarla no rompe la frase; limpiar.mjs aplica solo esas. raiz: true casa con sus terminaciones. La familia enlaces cuenta desde la segunda aparición. Criterio y forma de agregar entradas: references/lexico.md.",
+  "entradas": [
+    { "t": "en el vertiginoso mundo de", "familia": "aperturas", "peso": 3, "accion": "marcar", "seguro": false },
+    { "t": "hoy amanecí reflexivo", "familia": "aperturas", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "hoy quiero hablarte de", "familia": "aperturas", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "les cuento algo que me pasó", "familia": "aperturas", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "en el mundo actual", "familia": "aperturas", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "vivimos en una época", "familia": "aperturas", "peso": 3, "accion": "marcar", "seguro": false },
+    { "t": "déjame contarte", "familia": "aperturas", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "quiero compartir una reflexión", "familia": "aperturas", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "esto me voló la cabeza", "familia": "aperturas", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "nadie habla de esto", "familia": "aperturas", "peso": 3, "accion": "marcar", "seguro": false },
+    { "t": "hablemos de", "familia": "aperturas", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "pocas veces lo digo", "familia": "aperturas", "peso": 2, "accion": "marcar", "seguro": false },
+
+    { "t": "en resumen", "familia": "cierres", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "y tú, ¿en qué equipo estás?", "familia": "cierres", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "espero que te sirva", "familia": "cierres", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "¿y tú qué opinas? te leo", "familia": "cierres", "peso": 3, "accion": "marcar", "seguro": false },
+    { "t": "te leo en los comentarios", "familia": "cierres", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "comparte si te resonó", "familia": "cierres", "peso": 3, "accion": "marcar", "seguro": false },
+    { "t": "etiqueta a alguien que necesite leer esto", "familia": "cierres", "peso": 3, "accion": "marcar", "seguro": false },
+    { "t": "nos vemos en el próximo post", "familia": "cierres", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "¿estás listo para dar el salto?", "familia": "cierres", "peso": 3, "accion": "marcar", "seguro": false },
+    { "t": "piénsalo", "familia": "cierres", "peso": 1, "accion": "marcar", "seguro": false },
+
+    { "t": "cabe destacar que", "familia": "relleno", "peso": 2, "accion": "quitar", "seguro": true },
+    { "t": "es importante señalar que", "familia": "relleno", "peso": 2, "accion": "quitar", "seguro": true },
+    { "t": "sin lugar a dudas", "familia": "relleno", "peso": 2, "accion": "quitar", "seguro": true },
+    { "t": "dicho esto", "familia": "relleno", "peso": 1, "accion": "quitar", "seguro": true },
+    { "t": "vale la pena mencionar que", "familia": "relleno", "peso": 2, "accion": "quitar", "seguro": true },
+    { "t": "en este sentido", "familia": "relleno", "peso": 1, "accion": "quitar", "seguro": true },
+    { "t": "a decir verdad", "familia": "relleno", "peso": 1, "accion": "quitar", "seguro": true },
+    { "t": "por así decirlo", "familia": "relleno", "peso": 1, "accion": "quitar", "seguro": true },
+    { "t": "de alguna manera", "familia": "relleno", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "básicamente", "familia": "relleno", "peso": 1, "accion": "quitar", "seguro": true },
+    { "t": "literalmente", "familia": "relleno", "peso": 1, "accion": "quitar", "seguro": true },
+    { "t": "en pocas palabras", "familia": "relleno", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "lo cierto es que", "familia": "relleno", "peso": 2, "accion": "quitar", "seguro": true },
+    { "t": "hay que tener en cuenta que", "familia": "relleno", "peso": 2, "accion": "marcar", "seguro": false },
+
+    { "t": "revolucionari", "raiz": true, "familia": "infladas", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "disruptiv", "raiz": true, "familia": "infladas", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "potenciar", "familia": "infladas", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "desbloque", "raiz": true, "familia": "infladas", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "transformador", "raiz": true, "familia": "infladas", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "brutal", "familia": "infladas", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "de otro nivel", "familia": "infladas", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "increíble", "familia": "infladas", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "apasionad", "raiz": true, "familia": "infladas", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "innovador", "raiz": true, "familia": "infladas", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "sin precedentes", "familia": "infladas", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "impulsar", "familia": "infladas", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "de clase mundial", "familia": "infladas", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "solución integral", "familia": "infladas", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "al siguiente nivel", "familia": "infladas", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "fascinante", "familia": "infladas", "peso": 1, "accion": "marcar", "seguro": false },
+
+    { "t": "sinergi", "raiz": true, "familia": "oficina", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "propuesta de valor", "familia": "oficina", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "aterrizar", "familia": "oficina", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "salir de la zona de confort", "familia": "oficina", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "ecosistema", "familia": "oficina", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "stakeholders", "familia": "oficina", "peso": 1, "accion": "cambiar", "por": "involucrados", "seguro": false },
+    { "t": "accionable", "raiz": true, "familia": "oficina", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "apalanc", "raiz": true, "familia": "oficina", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "mindset", "familia": "oficina", "peso": 2, "accion": "cambiar", "por": "forma de pensar", "seguro": false },
+    { "t": "pensar fuera de la caja", "familia": "oficina", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "ganar-ganar", "familia": "oficina", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "agregar valor", "familia": "oficina", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "generar valor", "familia": "oficina", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "en la misma página", "familia": "oficina", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "bajar a tierra", "familia": "oficina", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "círculo virtuoso", "familia": "oficina", "peso": 1, "accion": "marcar", "seguro": false },
+
+    { "t": "con el corazón lleno", "familia": "solemnes", "peso": 3, "accion": "marcar", "seguro": false },
+    { "t": "les comparto con mucha emoción", "familia": "solemnes", "peso": 3, "accion": "marcar", "seguro": false },
+    { "t": "gracias a la vida", "familia": "solemnes", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "un nuevo capítulo", "familia": "solemnes", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "con mucho orgullo", "familia": "solemnes", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "tengo el honor de", "familia": "solemnes", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "infinitamente agradecid", "raiz": true, "familia": "solemnes", "peso": 2, "accion": "marcar", "seguro": false },
+    { "t": "ha sido un viaje increíble", "familia": "solemnes", "peso": 3, "accion": "marcar", "seguro": false },
+    { "t": "no podría estar más feliz", "familia": "solemnes", "peso": 3, "accion": "marcar", "seguro": false },
+    { "t": "cierro una etapa", "familia": "solemnes", "peso": 2, "accion": "marcar", "seguro": false },
+
+    { "t": "además", "familia": "enlaces", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "asimismo", "familia": "enlaces", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "por otro lado", "familia": "enlaces", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "en definitiva", "familia": "enlaces", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "por lo tanto", "familia": "enlaces", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "de igual manera", "familia": "enlaces", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "en consecuencia", "familia": "enlaces", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "no obstante", "familia": "enlaces", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "es decir", "familia": "enlaces", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "en primer lugar", "familia": "enlaces", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "por último", "familia": "enlaces", "peso": 1, "accion": "marcar", "seguro": false },
+    { "t": "finalmente", "familia": "enlaces", "peso": 1, "accion": "marcar", "seguro": false }
+  ],
+  "moldes": [
+    {
+      "id": "no-es-x-es-y",
+      "expresion": "(?<![\\p{L}])no (?:es|era|se trata de) [^.!?\\n]{1,60}[.,;:]\\s*(?:es|era|se trata de)(?![\\p{L}])",
+      "que_es": "Niega una idea para presentar otra como gran giro.",
+      "como_arreglar": "Di directo lo que sí es, con un ejemplo tuyo."
+    },
+    {
+      "id": "pregunta-y-respuesta",
+      "expresion": "¿[^?\\n]{3,60}\\?\\s*(?:[\\p{L}\\p{N}]+[ ,]*){1,4}[.!](?:\\s|$)",
+      "que_es": "Pregunta corta que el mismo texto contesta en cuatro palabras o menos.",
+      "como_arreglar": "Junta pregunta y respuesta en una frase normal, o deja la pregunta para el lector."
+    },
+    {
+      "id": "triada",
+      "expresion": "(?:^|[.!?]\\s+|\\n)(sin|más|menos|cero|ni|nada de) [^.!?\\n]{1,30}\\.\\s+\\1 [^.!?\\n]{1,30}\\.\\s+\\1 [^.!?\\n]{1,30}\\.",
+      "que_es": "Tres frases paralelas que empiezan igual, en fila.",
+      "como_arreglar": "Quédate con la más concreta y conviértela en una escena o un número."
+    },
+    {
+      "id": "dos-puntos-de-revelacion",
+      "expresion": "(?<![\\p{L}])(?:la clave|el secreto|la verdad|el truco|la lección|la respuesta|el resultado|spoiler)\\s*:",
+      "que_es": "Anuncia una revelación con dos puntos en vez de darla.",
+      "como_arreglar": "Quita el anuncio y escribe la idea como frase completa."
+    },
+    {
+      "id": "apertura-de-epoca",
+      "expresion": "(?<![\\p{L}])(?:en un mundo (?:donde|en el que|cada vez más)|en (?:estos|los) tiempos (?:que corren|actuales)|en pleno 20\\d\\d)",
+      "que_es": "Arranca hablando de la época en lugar de algo que pasó.",
+      "como_arreglar": "Empieza por un momento concreto: quién, cuándo, qué pasó."
+    },
+    {
+      "id": "cierre-moraleja",
+      "expresion": "(?:^|\\n)\\s*(?:moraleja|la lección (?:es|aquí)|al final,? lo que importa|recuerda:)",
+      "que_es": "Cierra explicando la enseñanza como fábula.",
+      "como_arreglar": "Termina con lo que hiciste después o con una pregunta concreta."
+    },
+    {
+      "id": "anzuelo-de-interaccion",
+      "expresion": "(?<![\\p{L}])(?:comenta\\s+[\"“«]?[\\p{L}]+[\"”»]?\\s+(?:y|si|para)|dale (?:like|me gusta)|repostea si|comparte (?:esto )?si|sígueme para más|etiqueta a alguien)",
+      "que_es": "Pide reacciones a cambio de nada (comenta, dale like, repostea).",
+      "como_arreglar": "Haz una pregunta real que tu público quiera contestar, o no pidas nada."
+    },
+    {
+      "id": "lista-de-emojis",
+      "expresion": "(?:^|\\n)[\\t ]*\\p{Extended_Pictographic}[^\\n]*\\n[\\t ]*\\p{Extended_Pictographic}[^\\n]*\\n[\\t ]*\\p{Extended_Pictographic}",
+      "que_es": "Tres renglones seguidos que empiezan con un pictograma.",
+      "como_arreglar": "Usa guiones o números, o une las ideas en un párrafo."
+    },
+    {
+      "id": "muro-de-hashtags",
+      "expresion": "(?:#[\\p{L}\\p{N}_]+[\\s,]*){4,}",
+      "que_es": "Cuatro o más etiquetas juntas.",
+      "como_arreglar": "Deja dos como máximo, las que tu público de verdad sigue."
+    },
+    {
+      "id": "resto-de-asistente",
+      "expresion": "(?:¡claro!|claro, aquí (?:tienes|está)|aquí tienes (?:una|el|la|tu)|espero que (?:esto|este texto) te (?:ayude|sirva)|¿quieres que lo (?:ajuste|cambie|mejore)|como modelo de lenguaje)",
+      "que_es": "Frase de asistente que quedó pegada al copiar.",
+      "como_arreglar": "Bórrala completa."
+    },
+    {
+      "id": "anuncio-solemne",
+      "expresion": "(?<![\\p{L}])(?:me (?:complace|enorgullece|alegra) (?:anunciar|compartir|contarles)|(?:feliz|orgullos[oa]|emocionad[oa]) de (?:anunciar|compartir))",
+      "que_es": "Anuncio de ceremonia antes de la noticia.",
+      "como_arreglar": "Da la noticia en la primera línea y di qué cambia para tu público."
+    },
+    {
+      "id": "falso-secreto",
+      "expresion": "(?<![\\p{L}])(?:lo que nadie te (?:dice|cuenta)|nadie habla de esto|el secreto que|lo que (?:nadie|los expertos no) quiere[n]? que sepas)",
+      "que_es": "Promete un secreto que casi nunca lo es.",
+      "como_arreglar": "Cuenta lo que aprendiste y cómo lo aprendiste, sin misterio."
+    },
+    {
+      "id": "escalera",
+      "expresion": "(?:^|[.!?]\\s+|\\n)([\\p{L}]+)(?![\\p{L}])[^.!?\\n]*[.!?\\n]\\s*\\1(?![\\p{L}])[^.!?\\n]*[.!?\\n]\\s*\\1(?![\\p{L}])",
+      "que_es": "Tres o más frases seguidas que empiezan con la misma palabra.",
+      "como_arreglar": "Cambia el arranque de dos de ellas o júntalas."
+    }
+  ]
+}

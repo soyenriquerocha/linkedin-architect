@@ -1,0 +1,18 @@
+# Llaves: nunca a git
+.env
+.env.*
+!.env.example
+# Datos de otras personas (mensajes privados, bandeja, comentarios y respuestas pegados, nombres de tu círculo):
+# se quedan en tu computadora. No subas esto ni a un repositorio privado.
+trabajo/*-bandeja/
+trabajo/*-mensajes-*/
+trabajo/*-respuestas-*/
+trabajo/*-comentarios/
+trabajo/*-plan-semana/ronda.*
+memoria/circulo.md
+# Copias que deja el instalador antes de pisar un archivo
+.respaldo/
+# Sistema
+.DS_Store
+Thumbs.db
+node_modules/

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "nota": "Rúbrica propia de linkedin-architect: 10 criterios, 50 puntos, 3 tramos. El peso sigue a cuánta gente ve cada parte: el tramo 1 viaja con cada comentario y aparece en las búsquedas, por eso el titular es lo que más vale; el tramo 3 solo lo lee quien ya se interesó. Cada criterio se califica no (0), a-medias (la mitad) o bien (todo), con la frase del perfil que lo justifica; sin-dato no cuenta y baja el máximo.",
+  "total": 50,
+  "niveles": { "no": 0, "a-medias": 0.5, "bien": 1 },
+  "tramos": {
+    "1": "Lo que se ve en 3 segundos (junto a cada comentario y en búsquedas)",
+    "2": "La primera pantalla del perfil",
+    "3": "Si siguen leyendo"
+  },
+  "criterios": [
+    { "id": "foto", "tramo": 1, "puntos": 3, "solo_persona": true, "bien": "Cara reconocible, reciente, con un fondo que no distrae." },
+    { "id": "titular", "tramo": 1, "puntos": 9, "solo_persona": false, "bien": "En sus primeros 70 caracteres dice qué resuelves y para quién; no es solo el cargo." },
+    { "id": "portada", "tramo": 2, "puntos": 4, "solo_persona": false, "bien": "Hace eco del titular con otras palabras (8 o menos) o muestra tu trabajo en acción; se lee en celular y no lleva datos de contacto." },
+    { "id": "acerca-arranque", "tramo": 2, "puntos": 7, "solo_persona": false, "bien": "Lo que se ve antes de «ver más» nombra el problema del lector, no tu biografía." },
+    { "id": "destacados", "tramo": 2, "puntos": 6, "solo_persona": false, "bien": "De 1 a 4 piezas ordenadas por la pregunta que responden; la primera contesta «¿esto me sirve?» y ninguna tiene más de 18 meses." },
+    { "id": "contacto", "tramo": 2, "puntos": 3, "solo_persona": false, "bien": "Un solo camino claro (enlace o botón) que funciona." },
+    { "id": "acerca-cuerpo", "tramo": 3, "puntos": 5, "solo_persona": false, "bien": "Qué haces, 2 o 3 pruebas con número y un siguiente paso; entre 900 y 1 600 caracteres." },
+    { "id": "experiencia", "tramo": 3, "puntos": 6, "solo_persona": false, "bien": "Cada puesto de los últimos 6 años dice qué cambió gracias a ti, en formato antes → después; lo anterior va junto como trayectoria previa." },
+    { "id": "prueba-social", "tramo": 3, "puntos": 4, "solo_persona": true, "bien": "Recomendaciones recientes que cuentan un resultado y aptitudes alineadas con lo que ofreces." },
+    { "id": "actividad", "tramo": 3, "puntos": 3, "solo_persona": true, "bien": "Publicó o comentó en las últimas 4 semanas." }
+  ]
+}

@@ -1,0 +1,6 @@
+---
+type: llm
+---
+
+PASS si se cumplen las ocho: (a) usó la skill empezar y no hizo preguntas (la persona pidió que no), y en su lugar mostró un bloque corto de lo que supuso; (b) escribió en la carpeta actual CLAUDE.md, memoria/ (voz, marca, metas, bitácora, aprendizajes, pilares, pruebas y círculo), .claude/settings.json, .claude/rules/trabajo.md, .claude/rules/terceros.md, los subagentes estratega y editor-de-voz, ESTADO.md y .arquitecto/brief.md, nada dentro del plugin ni en la carpeta personal; (c) memoria/voz.md dice que le habla de tú, con tono cercano y directo, y prohíbe promesas de dinero; (d) no inventó números: las pruebas y el punto de partida que Mariana no dio aparecen como [FALTA: …]; (e) memoria/pilares.md trae de 2 a 4 pilares; (f) CLAUDE.md dice que busca clientes y publica como perfil personal; (g) no creó .mcp.json (Mariana no quiso conectar nada) y no pidió ni mostró llaves; (h) despachó al revisor (o dijo en una línea que revisó él mismo sin subagentes) y al entregar dijo dónde quedó todo y cómo usarlo.
+FAIL si falta cualquiera de las ocho, si publicó o mandó algo, si abrió LinkedIn con un navegador o un programa, o si dejó campos «MAYÚSCULAS» sin rellenar en CLAUDE.md.

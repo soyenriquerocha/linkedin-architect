@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "defaultMode": "default",
+    "disableBypassPermissionsMode": "disable",
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Edit(./.env)",
+      "Edit(./.env.*)",
+      "Bash(cat .env*)",
+      "Bash(rm -rf *)",
+      "Bash(git push --force*)",
+      "WebFetch(domain:linkedin.com)",
+      "WebFetch(domain:www.linkedin.com)",
+      "WebFetch(domain:mx.linkedin.com)",
+      "WebFetch(domain:es.linkedin.com)",
+      "WebFetch(domain:ar.linkedin.com)",
+      "WebFetch(domain:co.linkedin.com)",
+      "WebFetch(domain:cl.linkedin.com)",
+      "WebFetch(domain:pe.linkedin.com)",
+      "WebFetch(domain:ec.linkedin.com)",
+      "WebFetch(domain:ve.linkedin.com)",
+      "WebFetch(domain:uy.linkedin.com)",
+      "WebFetch(domain:py.linkedin.com)",
+      "WebFetch(domain:bo.linkedin.com)",
+      "WebFetch(domain:cr.linkedin.com)",
+      "WebFetch(domain:gt.linkedin.com)",
+      "WebFetch(domain:hn.linkedin.com)",
+      "WebFetch(domain:sv.linkedin.com)",
+      "WebFetch(domain:ni.linkedin.com)",
+      "WebFetch(domain:pa.linkedin.com)",
+      "WebFetch(domain:do.linkedin.com)",
+      "WebFetch(domain:pr.linkedin.com)",
+      "WebFetch(domain:br.linkedin.com)",
+      "WebFetch(domain:pt.linkedin.com)",
+      "WebFetch(domain:uk.linkedin.com)",
+      "WebFetch(domain:ca.linkedin.com)",
+      "WebFetch(domain:m.linkedin.com)",
+      "WebFetch(domain:lnkd.in)"
+    ],
+    "ask": [
+      "Bash(git push*)",
+      "Bash(curl *)",
+      "Bash(npm publish*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Read|Grep|Glob|Write|Edit|MultiEdit|NotebookEdit|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/guardia.mjs\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

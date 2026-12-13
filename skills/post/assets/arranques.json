@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "nota": "Arranques propios de linkedin-architect. 14 en 5 familias. Cada uno dice cómo se arma en una frase (sin plantilla con huecos), qué dato real pide, para qué trabajos sirve y cómo se echa a perder. Por qué 14: cubren los 4 trabajos con al menos 5 opciones cada uno sin que dos se parezcan tanto que la persona no note la diferencia.",
+  "familias": {
+    "escena": "te meto en un momento",
+    "dato": "te doy una prueba",
+    "postura": "te digo qué pienso",
+    "utilidad": "te ahorro trabajo",
+    "giro": "te cambio el marco"
+  },
+  "mapa_trabajos": {
+    "encontrar": ["utilidad", "giro"],
+    "recordar": ["postura", "giro"],
+    "creer": ["dato", "escena"],
+    "escribir": ["dato", "utilidad"]
+  },
+  "arranques": [
+    {
+      "id": "escena-en-curso",
+      "familia": "escena",
+      "como_se_arma": "Empiezas a media acción, con una hora o un lugar concreto, y sin explicar todavía por qué importa.",
+      "pide": "fecha",
+      "sirve_para": ["creer", "recordar"],
+      "cuidado": "Se echa a perder si la escena tarda más de dos renglones en llegar al punto o si el lugar es genérico («en una reunión»)."
+    },
+    {
+      "id": "frase-oida",
+      "familia": "escena",
+      "como_se_arma": "Abres con lo que alguien te dijo, literal y entre comillas, y en el renglón siguiente quién lo dijo y cuándo.",
+      "pide": "cita",
+      "sirve_para": ["creer", "encontrar"],
+      "cuidado": "Si la frase no la dijo nadie de verdad, no se usa: una cita inventada rompe la confianza de todo el post."
+    },
+    {
+      "id": "lo-que-creia",
+      "familia": "escena",
+      "como_se_arma": "Cuentas lo que dabas por cierto antes de que algo concreto te hiciera cambiar de idea.",
+      "pide": "nada",
+      "sirve_para": ["creer", "recordar"],
+      "cuidado": "Se vuelve sermón si el cambio no tiene un hecho que lo provocó; nombra qué pasó."
+    },
+    {
+      "id": "numero-propio",
+      "familia": "dato",
+      "como_se_arma": "Abres con un número tuyo que tenga unidad y periodo, y en el renglón siguiente qué significa para el lector.",
+      "pide": "cifra",
+      "sirve_para": ["creer", "escribir"],
+      "cuidado": "Sin unidad o sin periodo el número no dice nada; sin recibo en memoria/pruebas.md no se publica."
+    },
+    {
+      "id": "lado-a-lado",
+      "familia": "dato",
+      "como_se_arma": "Pones dos cosas medidas una junto a la otra (antes y después, un método contra otro) y dejas que la diferencia hable.",
+      "pide": "cifra",
+      "sirve_para": ["creer", "encontrar"],
+      "cuidado": "Si las dos medidas no son comparables (otro periodo, otra muestra) el contraste engaña; dilo o cámbialo."
+    },
+    {
+      "id": "recuento",
+      "familia": "dato",
+      "como_se_arma": "Dices de cuántos casos tuyos hablas y cuántos cayeron en lo mismo, antes de decir qué fue.",
+      "pide": "cifra",
+      "sirve_para": ["creer", "escribir"],
+      "cuidado": "Con muy pocos casos suena a estadística inflada; si son tres, di tres."
+    },
+    {
+      "id": "regla-de-casa",
+      "familia": "postura",
+      "como_se_arma": "Enuncias una regla que sigues en tu trabajo y que otros en tu gremio no siguen, en una sola frase firme.",
+      "pide": "nada",
+      "sirve_para": ["recordar", "encontrar"],
+      "cuidado": "Si la regla es obvia («escucha al cliente») no hay postura; tiene que haber alguien que haga lo contrario."
+    },
+    {
+      "id": "desacuerdo-acotado",
+      "familia": "postura",
+      "como_se_arma": "Dices con qué práctica común no estás de acuerdo y en qué situación exacta, sin atacar a nadie.",
+      "pide": "nada",
+      "sirve_para": ["recordar"],
+      "cuidado": "Se echa a perder si suena a pleito o si el desacuerdo es contra una idea que nadie defiende."
+    },
+    {
+      "id": "lo-que-deje",
+      "familia": "postura",
+      "como_se_arma": "Cuentas algo que dejaste de hacer en tu trabajo y desde cuándo, antes de explicar por qué.",
+      "pide": "fecha",
+      "sirve_para": ["recordar", "creer"],
+      "cuidado": "Si no dices qué hiciste en su lugar, el lector se queda sin nada que llevarse."
+    },
+    {
+      "id": "herramienta-en-mano",
+      "familia": "utilidad",
+      "como_se_arma": "Anuncias que vas a mostrar el correo, la tabla o la lista que usas tú, y la muestras en el cuerpo del post.",
+      "pide": "nada",
+      "sirve_para": ["encontrar", "escribir"],
+      "cuidado": "Si la herramienta no aparece completa en el post (o pide un enlace para verla) el arranque promete de más."
+    },
+    {
+      "id": "error-de-tu-puesto",
+      "familia": "utilidad",
+      "como_se_arma": "Nombras un error frecuente del puesto del lector, con el nombre del puesto, y qué le cuesta.",
+      "pide": "nada",
+      "sirve_para": ["encontrar", "escribir"],
+      "cuidado": "Si regaña al lector en vez de ayudarle, se pierde; habla del error, no de la persona."
+    },
+    {
+      "id": "pregunta-de-oficio",
+      "familia": "utilidad",
+      "como_se_arma": "Haces una pregunta que solo se hace quien conoce el trabajo por dentro, y la contestas en el post.",
+      "pide": "nada",
+      "sirve_para": ["encontrar", "escribir"],
+      "cuidado": "Una pregunta que cualquiera haría («¿quieres vender más?») no filtra a nadie; tiene que sonar a oficio."
+    },
+    {
+      "id": "otra-definicion",
+      "familia": "giro",
+      "como_se_arma": "Tomas un término de tu gremio y das la definición que usas tú, distinta de la de manual.",
+      "pide": "nada",
+      "sirve_para": ["encontrar", "recordar"],
+      "cuidado": "Si la definición nueva es solo un juego de palabras, el giro no aguanta el resto del post."
+    },
+    {
+      "id": "costo-escondido",
+      "familia": "giro",
+      "como_se_arma": "Dices qué cuesta, sin que se note, una práctica que todos consideran normal o gratis.",
+      "pide": "nada",
+      "sirve_para": ["encontrar", "recordar"],
+      "cuidado": "Si pones un monto, tiene que ser tuyo y con recibo; si no lo tienes, describe el costo sin número."
+    }
+  ],
+  "pruebas": [
+    { "id": "corte", "nombre": "Corte", "pregunta": "¿Se entiende completo con lo que cabe antes de «…ver más»?" },
+    { "id": "deuda", "nombre": "Deuda", "pregunta": "¿Abre algo que el post paga antes de la mitad?" },
+    { "id": "recibo", "nombre": "Recibo", "pregunta": "¿El dato que lleva lo puede demostrar la persona (o no lleva dato)?" },
+    { "id": "sin-disfraz", "nombre": "Sin disfraz", "pregunta": "¿Evita anunciar el tema, gritar con mayúsculas sostenidas y pedir algo?" }
+  ]
+}

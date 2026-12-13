@@ -1,0 +1,16 @@
+{
+  "titulo_documento": "Cinco errores al contratar a tu primer vendedor",
+  "autor": "Mariana Ríos",
+  "pie": "linkedin.com/in/ejemplo",
+  "formato": "vertical",
+  "laminas": [
+    { "tipo": "portada", "titulo": "Tu primer vendedor: cinco errores caros", "sub": "Lo que aprendí contratando para una pyme de servicios, ¿te suena?" },
+    { "tipo": "porque", "titulo": "Por qué importa", "cuerpo": "Un mal primer vendedor no solo cuesta su sueldo: cuesta los meses en que crees que el problema es el mercado." },
+    { "tipo": "idea", "titulo": "1. Buscar a alguien igual a ti", "cuerpo": "Tú vendes porque conoces el producto. Él necesita un proceso que pueda repetir sin ti." },
+    { "tipo": "idea", "titulo": "2. Pagar solo comisión", "cuerpo": "Sin un fijo, el vendedor persigue lo fácil y deja las cuentas que tardan pero valen." },
+    { "tipo": "dato", "titulo": "[FALTA: tu número] meses", "cuerpo": "Es lo que tardó mi primer vendedor en cerrar su primera venta grande. Planea con ese tiempo." },
+    { "tipo": "idea", "titulo": "3. No darle una lista de clientes", "cuerpo": "Pedirle que empiece de cero es pedirle que adivine. Dale tus diez mejores clientes y por qué te compraron." },
+    { "tipo": "resumen", "titulo": "En corto", "cuerpo": "Proceso antes que talento. Fijo más comisión. Lista de clientes desde el día uno. Paciencia medida." },
+    { "tipo": "cierre", "titulo": "¿Cuál te pasó a ti?", "cuerpo": "Cuéntamelo en los comentarios: estoy armando la guía completa para dueños de pymes." }
+  ]
+}
