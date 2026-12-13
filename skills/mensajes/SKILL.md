@@ -11,7 +11,7 @@ description: >-
   a connection request to…», «what do I message this lead».
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   autor: "Enrique Rocha · tododeia"
   repo: "soyenriquerocha/linkedin-architect"
 allowed-tools: Read Write Edit Glob Grep Bash(node "${CLAUDE_SKILL_DIR}/scripts/revisar-mensaje.mjs" *) Bash(node "${CLAUDE_SKILL_DIR}/../humanizar/scripts/medir.mjs" *) Bash(node "${CLAUDE_SKILL_DIR}/../humanizar/scripts/limpiar.mjs" *)

@@ -11,7 +11,7 @@ description: >-
   and tells you what to repeat, drop and test. Use when «analyze my LinkedIn analytics export».
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   autor: "Enrique Rocha · tododeia"
   repo: "soyenriquerocha/linkedin-architect"
 allowed-tools: Read Write Edit Glob Grep Bash(node "${CLAUDE_SKILL_DIR}/scripts/analizar.mjs" *)

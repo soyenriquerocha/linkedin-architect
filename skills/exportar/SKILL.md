@@ -8,7 +8,7 @@ description: >-
   EN: Copies the plugin's domain skills into the project's .claude/skills/. Use when «use it without the plugin».
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   autor: "Enrique Rocha · tododeia"
   repo: "soyenriquerocha/linkedin-architect"
 allowed-tools: Read Glob Bash(node "${CLAUDE_SKILL_DIR}/scripts/exportar.mjs" *)

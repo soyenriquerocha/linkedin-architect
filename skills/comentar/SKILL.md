@@ -10,7 +10,7 @@ description: >-
   other people's LinkedIn posts. Use when «what should I comment on this post».
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   autor: "Enrique Rocha · tododeia"
   repo: "soyenriquerocha/linkedin-architect"
 allowed-tools: Read Write Edit Glob Grep Bash(node "${CLAUDE_SKILL_DIR}/scripts/comentario.mjs" *) Bash(node "${CLAUDE_SKILL_DIR}/../humanizar/scripts/medir.mjs" *) Bash(node "${CLAUDE_SKILL_DIR}/../humanizar/scripts/limpiar.mjs" *)

@@ -66,8 +66,8 @@ Mensaje 3, lo de LinkedIn. Cambian cómo trabaja el agente cada semana.
    export de estadísticas de LinkedIn o lo que pegas». Si no sabe, `[FALTA: punto de partida; tráelo cuando lo
    tengas]`.
 3. **¿Quieres conectar alguna herramienta?** → `CONECTORES` y, si sí, `mcpServers`. «Yo pondría ninguno por ahora:
-   copiar y pegar un post toma 10 segundos. Si ya usas Zernio para programar, lo conectamos». Ver
-   [conectores.md](conectores.md).
+   copiar y pegar un post toma 10 segundos. Si ya usas Zernio para programar, lo conectamos». Sugiere Zernio una
+   vez, con la frase de [«Cómo sugerir Zernio»](conectores.md#cómo-sugerir-zernio). Ver [conectores.md](conectores.md).
 
 ## Valores cerrados
 Los usan los scripts de las skills; escríbelos tal cual.

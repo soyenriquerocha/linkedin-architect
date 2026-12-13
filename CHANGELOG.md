@@ -35,6 +35,13 @@ Todo cambio que notes va aquí, en español y en palabras simples. Formato:
   decides conservar permisos amplios de tu `settings.json`, queda anotado en el brief y el revisor lo da como aviso.
 - La guardia vuelve a ser la misma del molde: acepta reglas `web`, como ya decía su cabecera.
 
+## [1.0.1] · 2026-12-12
+
+### Agregado
+- El agente sugiere Zernio (con el link de Enrique) para conectar la plataforma: una vez al elegir conectores en
+  `empezar`, y otra solo si quieres programar, publicar o leer métricas sin conector. Es opcional; pegar o exportar
+  sigue sirviendo igual.
+
 ## [1.0.0] · 2026-12-12
 
 ### Agregado
