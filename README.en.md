@@ -1,18 +1,15 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/hero-dark-en-static.svg">
-    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/hero-light-en-static.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-en.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light-en.svg">
-    <img alt="LinkedIn Architect: your LinkedIn agent. Posts that sound like you, your week planned and nothing published without your yes." src="assets/hero-dark-en.svg" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-en-static.svg">
+    <img alt="LinkedIn Architect: it interviews you and builds your LinkedIn agent: posts, comments and messages that sound like you" src="assets/hero-en.svg" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Claude_Code-Plugin-FA8625?style=for-the-badge&logo=claude&logoColor=white&labelColor=0A0A0B" alt="Claude Code plugin"></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Claude_Code-Plugin-0A66C2?style=for-the-badge&logo=claude&logoColor=white&labelColor=0A0A0B" alt="Claude Code plugin"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge&labelColor=0A0A0B" alt="MIT License"></a>
-  <a href="README.md"><img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol-FA8625?style=for-the-badge&labelColor=0A0A0B" alt="Español"></a>
-  <a href="README.en.md"><img src="https://img.shields.io/badge/Lang-English-0A0A0B?style=for-the-badge&labelColor=0A0A0B" alt="English"></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol-0A0A0B?style=for-the-badge&labelColor=0A0A0B" alt="Español"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/Lang-English-0A66C2?style=for-the-badge&labelColor=0A0A0B" alt="English"></a>
 </p>
 
 <p align="center"><b>You walk away with your LinkedIn agent: it writes in your voice, plans your week and never publishes without your yes.</b></p>
@@ -39,6 +36,11 @@ repeat. It's for people who sell, look for a job, hire, or want to be known for 
 ---
 
 ## What it looks like
+
+<p align="center"><img src="assets/conversacion-en.svg" alt="Example conversation with LinkedIn Architect" width="100%"></p>
+
+<details>
+<summary>Show the conversation as text</summary>
 
 ```text
 You       /linkedin-architect:empezar
@@ -80,6 +82,8 @@ Claude    Three openings (I recommend the second one: a scene). Medium-size
           to copy and its receipt. Do you approve it?
 ```
 
+</details>
+
 ## Quick start
 
 In your terminal:
@@ -94,9 +98,16 @@ Or inside Claude Code: `/plugin marketplace add soyenriquerocha/linkedin-archite
 Then open **your project folder** in Claude Code and type `/linkedin-architect:empezar`, or say it in plain words:
 "build my LinkedIn agent". The interview takes a few minutes.
 
+<p align="center"><img src="assets/como-funciona-en.svg" alt="How LinkedIn Architect works in 5 steps: interview, plan, your yes, your agent and weekly improvement" width="100%"></p>
+
 ## What it builds for you
 
 Everything stays in your project, never inside the plugin:
+
+<p align="center"><img src="assets/tu-agente-en.svg" alt="The folder LinkedIn Architect builds in your project" width="100%"></p>
+
+<details>
+<summary>Show the tree as text</summary>
 
 ```
 CLAUDE.md                           who you are, what your agent does, its rules and which skill to use when
@@ -114,6 +125,8 @@ ESTADO.md                           what was done, what's next and what was deci
 env.example                         the list of keys, empty and commented
 ```
 
+</details>
+
 - **`CLAUDE.md`** is the sheet Claude reads every time you open the folder. Under 200 lines.
 - **`memoria/`** is your agent's notebook. You can read and change it whenever you want.
 - **`trabajo/`** keeps each piece with a receipt: what it is, where each fact came from and what's missing.
@@ -121,6 +134,11 @@ env.example                         the list of keys, empty and commented
   worth talking to; `lexico.json` and `huella.json` learn how you write.
 
 ## Skills
+
+<p align="center"><img src="assets/skills-en.svg" alt="LinkedIn Architect skills: what you say and what happens" width="100%"></p>
+
+<details>
+<summary>Show the skills table</summary>
 
 | What you say | What happens |
 |---|---|
@@ -138,6 +156,8 @@ env.example                         the list of keys, empty and commented
 | "Does this sound like a machine?" | `humanizar` cleans the text and measures it with six signals until it sounds like you |
 | "Evolve my agent" | `evolucionar` learns from your results and your corrections; applies with your "yes" |
 | "I want to use it without the plugin" | `exportar` copies the skills into your project (`.claude/skills/`) |
+
+</details>
 
 Each skill also works on its own, even if you haven't done the interview.
 
@@ -167,6 +187,8 @@ numbers on its own, you can connect a tool:
 `env.example` says where each key comes from. Copy it as `.env` and fill it in yourself.
 
 ## How it keeps you safe
+
+<p align="center"><img src="assets/guardia-en.svg" alt="Every action goes through the guard: it goes through, asks you or refuses" width="100%"></p>
 
 - **Nothing goes out without your "yes".** Publishing, sending messages or spending always starts as a draft. The
   guard (a program that checks every action before it happens) asks for your permission and refuses if Claude runs
