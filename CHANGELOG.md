@@ -5,6 +5,8 @@ Todo cambio que notes va aquí, en español y en palabras simples. Formato:
 
 ## [Sin publicar]
 
+## [1.0.3] · 2026-12-25
+
 ### Cambiado
 - `auditoria`: cruza los posts del libro TOP POSTS (solo URL y fecha) con sus fichas por URL, o por fecha cuando ese
   día hay un solo post y una sola ficha (y te pide confirmarlo); lista los posts sin ficha para que digas a cuál
@@ -16,6 +18,8 @@ Todo cambio que notes va aquí, en español y en palabras simples. Formato:
   acepta su propia ruta en `--revisar`.
 
 ### Arreglado
+- La guardia ya no frena una búsqueda en tu código cuando la frase termina en espacio (`grep -rn "def " src/`): la
+  confundía con buscar en toda la carpeta. Lo que toca tu archivo de llaves se sigue frenando.
 - `humanizar`: quitar una frase que era todo un inciso ya no deja «— —» ni «()»; la huella descarta textos repetidos
   y muestra los giros con tildes. `trocear` sale con 1 ante una fuente vacía; `revisar-post` no cuenta «#1» como
   hashtag. `comentar` ya no guarda nombres de terceros en la bitácora.
