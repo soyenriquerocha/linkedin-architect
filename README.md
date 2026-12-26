@@ -261,7 +261,7 @@ abre un [issue](https://github.com/soyenriquerocha/linkedin-architect/issues) co
 
 LinkedIn Architect es parte de la **serie Architect**: plugins de Claude Code que te entrevistan y arman tu propio agente
 para Instagram, YouTube, LinkedIn, réplicas, trading y fundadores. Lo hizo [Enrique Rocha](https://www.tododeia.com)
-(@soyenriquerocha) para la comunidad de [tododeia](https://www.tododeia.com), como parte del Maratón Claude 2026.
+(@soyenriquerocha) para la comunidad de [tododeia](https://www.tododeia.com).
 
 ## Licencia
 
