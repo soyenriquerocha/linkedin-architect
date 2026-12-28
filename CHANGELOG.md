@@ -5,6 +5,23 @@ Todo cambio que notes va aquí, en español y en palabras simples. Formato:
 
 ## [Sin publicar]
 
+## [1.1.0] · 2026-12-28
+
+### Agregado
+- Conectar Zernio ya no pide terminal: `empezar` te da un enlace que lo agrega a tu cuenta de Claude y no escribe nada
+  en tu carpeta. Si ya lo tienes conectado, lo nota y no te lo vuelve a ofrecer.
+
+### Cambiado
+- La entrevista recomienda conectar Zernio, y sigues sin él si prefieres esperar.
+- `evolucionar` también lee tus números cuando Zernio viene de tu cuenta de Claude; antes solo miraba `.mcp.json`.
+- La guardia entiende la versión 2 de Zernio: ya no frena lo que solo lee por `call_operation`; lo que
+  escribe, siempre pregunta. También pregunta por el programa de terminal de Zernio.
+
+### Arreglado
+- `bandeja` ya no ofrece leer tus mensajes con Zernio: LinkedIn no los da a otras apps.
+- `responder`, `auditoria` y `evolucionar` avisan qué posts alcanza a ver Zernio en un perfil personal.
+- `post` y `carrusel-pdf` dicen dónde van la hora, el primer comentario y el título del PDF.
+
 ## [1.0.3] · 2026-12-25
 
 ### Cambiado

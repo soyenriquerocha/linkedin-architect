@@ -65,8 +65,9 @@ Mensaje 3, lo de LinkedIn. Cambian cómo trabaja el agente cada semana.
 2. **¿Cuánto está ese número hoy y de dónde lo sacas?** → `PUNTO_DE_PARTIDA`, `FUENTE_METRICAS`. Recomienda «el
    export de estadísticas de LinkedIn o lo que pegas». Si no sabe, `[FALTA: punto de partida; tráelo cuando lo
    tengas]`.
-3. **¿Quieres conectar alguna herramienta?** → `CONECTORES` y, si sí, `mcpServers`. «Yo pondría ninguno por ahora:
-   copiar y pegar un post toma 10 segundos. Si ya usas Zernio para programar, lo conectamos». Sugiere Zernio una
+3. **¿Quieres conectar alguna herramienta?** → `CONECTORES` y, si sí, `mcpServers` (solo si va en el proyecto, no
+   si lo conecta desde su cuenta de Claude). Si ya hay herramientas de Zernio en la sesión, dilo, anótalo en `CONECTORES` y sigue. Si no: «Yo
+   conectaría Zernio, para programar tus posts desde aquí; si prefieres esperar, copias y pegas». Sugiérelo una
    vez, con la frase de [«Cómo sugerir Zernio»](conectores.md#cómo-sugerir-zernio). Ver [conectores.md](conectores.md).
 
 ## Valores cerrados
@@ -125,7 +126,7 @@ Todos van en `.arquitecto/respuestas.json`. Texto suelto o lista (una lista se e
 | `CONECTORES` | supuesto | mensaje 4 | CLAUDE.md |
 | `PRIMERA_PIEZA` | supuesto | supuesto | ESTADO.md |
 | `FECHA` | — | lo pone el instalador | varios |
-| `mcpServers` | solo con conectores | mensaje 4 | .mcp.json |
+| `mcpServers` | solo con un conector en el proyecto | mensaje 4 | .mcp.json |
 
 ## Exprés
 Si pide «hazlo ya», un solo mensaje con las 3 preguntas que más cambian el resultado: qué buscas en LinkedIn y como

@@ -21,7 +21,8 @@ Contenido: [de dónde salen](#de-dónde-salen-los-datos) · [columnas](#columnas
   primera hoja con fecha e impresiones en el mismo renglón de encabezado.
 - **Tabla pegada**: con barras (`| fecha | impresiones | … |`) o separada por tabuladores, guardada como `datos.md`.
 - **Conector de solo lectura**: si la persona conectó uno (por ejemplo Zernio) y trae estadísticas, se guardan en una
-  tabla y se analizan igual.
+  tabla y se analizan igual. En un perfil personal, Zernio da los números de cada post que salió por ahí o que se
+  importó por su enlace, y los totales del perfil: si faltan posts, pide el export y di en el informe cuántos se midieron.
 - Nunca se abre LinkedIn con un programa.
 
 ## Columnas que reconoce

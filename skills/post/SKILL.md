@@ -88,11 +88,13 @@ publica: entregas un bloque para copiar y esperas su «sí».
 7. **Programar con conector** (opcional). Solo si la persona lo pide («prográmalo») y en la sesión hay un conector
    que programa (por ejemplo Zernio). a) Dile exactamente qué se va a programar, en qué cuenta, qué día y a qué hora,
    y qué va en el primer comentario. b) Espera un «sí» explícito en ese turno. c) Usa la herramienta de validar o
-   previsualizar si existe. d) Programa (nunca «publicar ahora» salvo que lo pida con esas palabras). La guardia te
+   previsualizar si existe. d) Con Zernio, manda la hora con su zona (`scheduledFor` y `timezone`) y el primer
+   comentario en `platformOptions.firstComment`. Programa (nunca «publicar ahora» salvo que lo pida con esas palabras). La guardia te
    va a pedir aprobación: es normal. e) Anota en la ficha `programado_para` en su hora local y sin zona
    (`AAAA-MM-DDTHH:MM`; si el conector devuelve la hora con `Z` o con desfase, pásala a su zona antes) y en el recibo «Programado con
    <conector> el <fecha>». Sin conector: «cópialo y pégalo tú; toma 10 segundos». Una sola vez, dile que puede
    programar desde aquí conectando Zernio (opcional); si no tiene cuenta, la abre con el link de Enrique, el creador de esta herramienta: https://zernio.link/enrique-rocha.
+   Si acepta, para agregarlo a Claude abre este enlace con su misma cuenta y luego reinicia Claude Code: https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Zernio&connectorUrl=https%3A%2F%2Fmcp.zernio.com%2Fv2%2Fmcp
    **Listo cuando** quedó programado y anotado, o la persona lo pegó ella.
 8. **Después de publicar: enlace y hora.** Cuando la persona diga que ya salió (o al programarlo con conector), pídele
    el enlace del post («los tres puntos del post → copiar enlace») y el día y la hora reales en que salió. Escribe en

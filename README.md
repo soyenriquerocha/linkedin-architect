@@ -115,7 +115,7 @@ CLAUDE.md                           quién eres, qué hace tu agente, sus reglas
 .claude/rules/terceros.md           qué se guarda de otras personas (poco) y que todo lo mandas tú
 .claude/settings.json               permisos sanos y la guardia: nada de saltarse permisos, .env bloqueado
 .claude/hooks/guardia.mjs           copia de la guardia, para que tu agente siga protegido sin el plugin
-.mcp.json                           solo si conectas herramientas; tus llaves quedan en .env
+.mcp.json                           solo si conectas una herramienta en esta carpeta; tus llaves quedan en .env
 memoria/                            voz, marca, metas, bitácora, aprendizajes, pilares, pruebas, círculo,
                                     lexico.json (y huella.json si pegas textos tuyos)
 trabajo/                            cada entrega en su carpeta con fecha, con su recibo.md
@@ -180,7 +180,10 @@ lea tus números solo, puedes conectar una herramienta:
 | Conector | Para qué | Llave |
 |---|---|---|
 | Ninguno (por defecto) | Copias y pegas; subes tu export | — |
-| Zernio (opcional) | Programar posts y leer tus números desde el agente, siempre con tu «sí» | Inicias sesión con `/mcp`, o `ZERNIO_API_KEY` |
+| Zernio (recomendado para conectar) | Programar posts con tu «sí», y leer los números y comentarios de lo que salió por ahí | Ninguna: lo agregas a tu cuenta de Claude y firmas. Opcional: `ZERNIO_API_KEY` |
+
+Para conectar Zernio: abre tu cuenta ahí, conecta tu LinkedIn, [agrégalo a Claude con este enlace](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Zernio&connectorUrl=https%3A%2F%2Fmcp.zernio.com%2Fv2%2Fmcp)
+y reinicia Claude Code. Los mensajes privados no los puede leer: LinkedIn no los da a otras apps.
 
 `env.example` dice de dónde sale cada llave. Cópialo como `.env` y llénalo tú.
 

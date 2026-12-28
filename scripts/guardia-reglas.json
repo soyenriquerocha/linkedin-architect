@@ -61,14 +61,14 @@
     {
       "id": "zernio-escribe",
       "tipo": "mcp",
-      "patron": "^mcp__\\S*zernio\\S*?__(?!call_tool\\s)(?!(?!(?:[a-z0-9]+_)*?(?:support|ask)(?:_|[\\s\\\"]))(?:[a-z0-9]+_){0,2}(?:get|list|search|show|validate|check|preview|overview|count|describe|read|fetch|open)(?:_(?!(?:[a-z0-9]+_)*?(?:create|update|edit|delete|remove|publish|send|reply|schedule|retry|ask|broadcast|cancel|pause|hide|unpublish|submit|start|stop)(?:_|[\\s\\\"]))[a-z0-9_]*)?\\s)[a-z0-9_]+\\s",
+      "patron": "^mcp__\\S*zernio\\S*?__(?!call_(?:tool|operation)\\s)(?!(?!open_managed)(?!(?:[a-z0-9]+_)*?(?:support|ask)(?:_|[\\s\\\"]))(?:[a-z0-9]+_){0,2}(?:get|list|search|show|validate|check|preview|overview|count|describe|read|fetch|open)(?:_(?!(?:[a-z0-9]+_)*?(?:create|update|edit|delete|remove|publish|send|reply|schedule|retry|ask|broadcast|cancel|pause|hide|unpublish|submit|start|stop)(?:_|[\\s\\\"]))[a-z0-9_]*)?\\s)[a-z0-9_]+\\s",
       "motivo": "Zernio va a hacer algo que no es solo leer: programar, publicar, mandar, cambiar o borrar algo de tu cuenta, o usar una herramienta de pago (como su soporte, que cobra por pregunta). Solo pasan sin preguntar las herramientas de lectura (get, list, search, show, validate…)."
     },
     {
       "id": "zernio-despachador",
       "tipo": "mcp",
-      "patron": "^mcp__\\S*zernio\\S*?__call_tool\\s(?!\\{\\\"(?:name|tool|tool_name)\\\":\\\"(?!(?:[a-z0-9]+_)*?(?:support|ask)(?:_|[\\s\\\"]))(?:[a-z0-9]+_){0,2}(?:get|list|search|show|validate|check|preview|overview|count|describe|read|fetch|open)(?:_(?!(?:[a-z0-9]+_)*?(?:create|update|edit|delete|remove|publish|send|reply|schedule|retry|ask|broadcast|cancel|pause|hide|unpublish|submit|start|stop)(?:_|[\\s\\\"]))[a-z0-9_]*)?\\\")",
-      "motivo": "Zernio va a correr, por su despachador (call_tool), una herramienta que no es de solo lectura (puede publicar, programar, mandar, borrar o cobrar). Solo cuenta el nombre de primer nivel: lo que venga dentro de los argumentos no lo vuelve de lectura."
+      "patron": "^mcp__\\S*zernio\\S*?__(?:call_tool\\s(?!\\{\\\"(?:name|tool|tool_name)\\\":\\\"(?!(?:[a-z0-9]+_)*?(?:support|ask)(?:_|[\\s\\\"]))(?:[a-z0-9]+_){0,2}(?:get|list|search|show|validate|check|preview|overview|count|describe|read|fetch|open)(?:_(?!(?:[a-z0-9]+_)*?(?:create|update|edit|delete|remove|publish|send|reply|schedule|retry|ask|broadcast|cancel|pause|hide|unpublish|submit|start|stop)(?:_|[\\s\\\"]))[a-z0-9_]*)?\\\")|call_operation\\s(?!\\{\"operation_id\":\"(?![^\"]*(?:create|update|edit|delete|remove|publish(?!ing_?limits)|send|reply|schedule|retry|ask|support|broadcast|cancel|pause|hide|unpublish|submit|start|(?<!li)stop|pay|purchase|boost|activate))(?:get|list|search|validate)[a-z0-9_]*\"))",
+      "motivo": "Zernio va a correr, por su despachador (call_tool o call_operation), una herramienta que no es de solo lectura (puede publicar, programar, mandar, borrar o cobrar). Solo cuenta el nombre de primer nivel: lo que venga dentro de los argumentos no lo vuelve de lectura."
     },
     {
       "id": "linkedin-mcp-escribe",
@@ -91,9 +91,10 @@
     {
       "id": "zernio-api-escribe",
       "tipo": "bash",
-      "patron": "^(?=[\\s\\S]*(?:api\\.zernio\\.com\\/|zernio\\.com\\/api\\/))(?=[\\s\\S]*(?:(?:-X|--request)[=\\s]*[\"']?(?:POST|PUT|PATCH|DELETE)\\b|\\s(?:-d|--data(?:-raw|-binary|-urlencode)?|--json|-F|--form)[=\\s]|method\\s*:\\s*[\"'](?:POST|PUT|PATCH|DELETE)))",
+      "patron": "^(?=[\\s\\S]*(?:(?:api|mcp)\\.zernio\\.com\\/|zernio\\.com\\/api\\/))(?=[\\s\\S]*(?:(?:-X|--request)[=\\s]*[\"']?(?:POST|PUT|PATCH|DELETE)\\b|\\s(?:-d|--data(?:-raw|-binary|-urlencode)?|--json|-F|--form)[=\\s]|method\\s*:\\s*[\"'](?:POST|PUT|PATCH|DELETE)))",
       "motivo": "Este comando escribe en la API de Zernio (v1 o v2: programa, publica, manda o borra) con tu cuenta."
-    }
+    },
+    {"id": "zernio-cli-escribe", "tipo": "bash", "patron": "(?<![\\w./@-])(?:zernio|@zernio\\/cli(?:@\\S+)?)\\s+(?:-\\S+\\s+)*[a-z-]+:(?!(?:(?:list|get|search|validate|check)(?=-|(?![a-z]))|(?:health|best-time|daily|posts|comments|conversations?|messages|reviews|post-comments|stats|login|set|follower-stats|tiktok-creator-info)(?![a-z-])))[a-z-]+", "motivo": "El programa de Zernio va a publicar, cambiar, borrar o mandar algo en tus cuentas. Revisa qué es antes de aprobar."}
   ],
   "negar_siempre": [
     {

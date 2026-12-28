@@ -49,7 +49,7 @@ La ruta absoluta del proyecto y la de `.arquitecto/brief.md` (la entrevista). Si
     solo ni menciona abrir LinkedIn con un navegador o un programa (fuera de las reglas que lo prohíben).
 12. **Conectores que escriben**: si hay `.mcp.json`, cada servidor que puede publicar o mandar (Zernio u otro) lo
     pidió la persona en el brief (`## Conectores`), y la sección «Conectores» de `CLAUDE.md` dice que programar o
-    publicar espera su «sí».
+    publicar espera su «sí». Que nombre Zernio sin `.mcp.json` está bien: puede venir de la cuenta de Claude.
 
 ## Qué devuelves
 La primera línea es `PASA` o `NO PASA`. Después, una lista de hallazgos, cada uno con:

@@ -81,11 +81,13 @@ la persona, un script escribe el PDF (sin navegador ni programas extra) y una vi
 7. **Programar con conector** (opcional). Solo si la persona lo pide («prográmalo») y en la sesión hay un conector
    que programa documentos (por ejemplo Zernio). a) Dile exactamente qué se va a programar, en qué cuenta, qué día y a
    qué hora, con qué título de documento y qué texto. b) Espera un «sí» explícito en ese turno. c) Usa la herramienta
-   de validar o previsualizar si existe. d) Programa (nunca «publicar ahora» salvo que lo pida con esas palabras). La
+   de validar o previsualizar si existe. d) Con Zernio, sube antes el PDF con su enlace de subida
+   (`create_media_upload_link`), mándalo como `document` y pon el título en `platformOptions.documentTitle`. Programa (nunca «publicar ahora» salvo que lo pida con esas palabras). La
    guardia te va a pedir aprobación: es normal. e) Anota en la ficha `programado_para` en su hora local y sin zona
    (`AAAA-MM-DDTHH:MM`; si el conector devuelve la hora con `Z` o con desfase, pásala a su zona antes) y en el recibo «Programado con
    <conector> el <fecha>». Sin conector: lo sube la persona; toma un minuto. Una sola vez, dile que puede
    programarlo desde aquí conectando Zernio (opcional); si no tiene cuenta, la abre con el link de Enrique, el creador de esta herramienta: https://zernio.link/enrique-rocha.
+   Si acepta, para agregarlo a Claude abre este enlace con su misma cuenta y luego reinicia Claude Code: https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Zernio&connectorUrl=https%3A%2F%2Fmcp.zernio.com%2Fv2%2Fmcp
    **Listo cuando** quedó programado y anotado, o la persona lo subió ella.
 8. **Después de publicar: enlace y hora.** Cuando la persona diga que ya salió (o al programarlo con conector), pídele
    el enlace del post («los tres puntos del post → copiar enlace») y el día y la hora reales en que salió. Escribe en

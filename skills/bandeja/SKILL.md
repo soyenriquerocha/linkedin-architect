@@ -3,8 +3,7 @@ name: bandeja
 description: >-
   ES: Ordena los mensajes que llegaron a la bandeja de LinkedIn: los reparte en cliente posible, vacante, colega,
   favor, venta y basura, dice cuáles son plantilla automática o posible estafa y por qué señal, y redacta respuesta
-  solo para los que la merecen, empezando por los de hoy. Los mensajes entran pegados o por un conector que la persona
-  conectó; enviar por conector espera el «sí». Úsala cuando digan «ayúdame con mi bandeja de LinkedIn», «tengo muchos
+  solo para los que la merecen, empezando por los de hoy. Los mensajes entran pegados o en captura, y las respuestas las mandas tú. Úsala cuando digan «ayúdame con mi bandeja de LinkedIn», «tengo muchos
   mensajes sin contestar», «me escribió una reclutadora, ¿qué le respondo?», «¿este mensaje es spam?», «limpia mi
   inbox», aunque no digan «bandeja». No es para iniciar una conversación (skill mensajes) ni para comentarios en posts
   (skill responder). EN: Triages your LinkedIn inbox and drafts the replies worth sending. Use when «sort my LinkedIn
@@ -28,7 +27,7 @@ pena. Nada se manda solo.
 ## Reglas
 
 1. **Sin navegador sobre LinkedIn.** El acuerdo de usuario de LinkedIn prohíbe los robots. Los mensajes entran
-   pegados, en captura o por un conector de bandeja que la persona conectó (por ejemplo Zernio).
+   pegados o en captura. LinkedIn no da los mensajes privados a otras apps, así que Zernio tampoco los lee.
 2. **Empiezas con los conteos**: cuántos hay por bandeja y cuántos son para hoy.
 3. **6 bandejas y 3 urgencias** (criterio y ejemplos en [references/bandejas.md](references/bandejas.md)):
    `cliente-posible` · `vacante` · `colega` · `favor` · `venta` · `basura`; urgencia `hoy` · `esta-semana` ·
@@ -48,11 +47,9 @@ pena. Nada se manda solo.
 9. **Lo de terceros se queda en `trabajo/`.** Los mensajes pegados viven en la carpeta de la entrega; a `memoria/` no
    pasa nada de terceros. En la bitácora, solo conteos.
 10. **Nunca inventas** datos de la persona (tarifas, disponibilidad, experiencia). Si hace falta: `[FALTA: …]`.
-11. **Enviar por conector**, solo si la persona lo pide y lo conectó: muestras la tanda exacta (a quién, qué texto),
-    esperas un «sí» explícito en ese turno, y la guardia pide aprobación (es normal). Sin conector: «cópialo y pégalo
-    tú en LinkedIn». Una sola vez, dile que puede leer su bandeja desde aquí conectando Zernio (opcional, si su plan
-    lo permite); si no tiene cuenta, la abre con el link de Enrique, el creador de esta herramienta:
-    https://zernio.link/enrique-rocha.
+11. **Las respuestas las manda la persona a mano**: «cópialo y pégalo tú en LinkedIn». No ofrezcas Zernio para esto:
+    sirve para programar posts y contestar comentarios, no para mensajes de LinkedIn.
+
 12. **Lee la memoria si existe**: `memoria/voz.md`, `memoria/metas.md`, `memoria/aprendizajes.md`. Sin ella funciona
     igual y al final ofreces `empezar` en una línea.
 

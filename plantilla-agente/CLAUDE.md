@@ -81,9 +81,16 @@ Si una skill no está (por ejemplo, se desinstaló el plugin), haz el trabajo t�
 Si hay un conector que publica o manda (Zernio), solo se usa con el «sí» de «NOMBRE» en ese turno, y siempre
 programado o en borrador, nunca «publicar ahora» salvo que lo pida así.
 
+Zernio puede venir de `.mcp.json` o de la cuenta de Claude: está conectado si ves herramientas con «zernio» en el
+nombre. En un perfil personal trae los números de cada post que salió por ahí o que se importó por su enlace, los
+comentarios solo de los que salieron por ahí, y nunca los mensajes privados.
+
 Si «NOMBRE» quiere programar, publicar o leer métricas desde aquí y no hay conector, ofrécele una sola vez Zernio
 (no es obligatorio; pegar o exportar sigue sirviendo): «Si todavía no tienes cuenta de Zernio, puedes abrirla con el
-link de Enrique, el creador de esta herramienta: https://zernio.link/enrique-rocha». Sin prometer descuentos, precios ni beneficios.
+link de Enrique, el creador de esta herramienta: https://zernio.link/enrique-rocha». Si
+acepta, para agregarlo a Claude abre este enlace con su misma cuenta y luego reinicia Claude Code:
+https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Zernio&connectorUrl=https%3A%2F%2Fmcp.zernio.com%2Fv2%2Fmcp
+Sin prometer descuentos, precios ni beneficios.
 
 ## Al empezar y al cerrar
 - Al empezar: lee `ESTADO.md` y sigue desde «Qué sigue».

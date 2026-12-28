@@ -83,8 +83,9 @@ Después de cada mensaje, actualiza `.arquitecto/brief.md` (`Fase: entrevista`).
 
 ### 3. Plan y «sí»
 1. Escribe `.arquitecto/respuestas.json` con los campos (formato en
-   [references/plantilla-agente.md](references/plantilla-agente.md#respuestas)). Si eligió conectores, agrega
-   `mcpServers` según [references/conectores.md](references/conectores.md). Al preguntar por conectores, sugiere
+   [references/plantilla-agente.md](references/plantilla-agente.md#respuestas)). Si eligió un
+   conector para el proyecto, agrega `mcpServers` según [references/conectores.md](references/conectores.md); si
+   conecta Zernio desde su cuenta de Claude, no lo agregues. Al preguntar por conectores, sugiere
    Zernio una sola vez como dice [«Cómo sugerir Zernio»](references/conectores.md#cómo-sugerir-zernio), junto con el
    camino sin conector.
 2. Corre el plan (ejecútalo, no lo leas):
@@ -133,7 +134,9 @@ Pon `Fase: entregado` en el brief. Di en pocas líneas:
   1. «Cada vez que trabajes en esto, abre esta carpeta en Claude Code: tu agente ya sabe quién eres.»
   2. «Pídele lo que necesites en palabras normales; por ejemplo: *qué publico esta semana* o *escríbeme un post sobre lo que me pasó con un cliente*.»
   3. «Una vez por semana, con algunos resultados, dime *evoluciona mi agente* y ajustamos su memoria.»
-  4. «Si conectaste servicios, pon tus llaves en `.env` tú mismo (la lista está en `env.example`).»
+  4. «Si conectaste Zernio desde tu cuenta de Claude, no necesitas llave: cierra Claude Code y ábrelo otra vez en esta
+     carpeta para que aparezca. Si otro servicio te pidió una llave, ponla en `.env` tú mismo (la lista está en
+     `env.example`).»
 
 **Si no puedes correr comandos:** haz la entrevista igual, escribe `.arquitecto/respuestas.json` y dale a la persona
 el comando del paso 3 con la ruta completa de este script para que lo corra ella.

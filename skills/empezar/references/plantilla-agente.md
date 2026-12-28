@@ -19,7 +19,7 @@ CLAUDE.md                          quién es, qué hace, reglas, @memoria/…, q
 .claude/rules/terceros.md          reglas para datos de otras personas (círculo, mensajes, bandeja, comentarios)
 .claude/hooks/guardia.mjs          la guardia, copia de la del plugin, para que siga protegiendo sin él
 .claude/settings.json              valores sanos: niega leer .env, pide permiso para push y curl, sin bypass
-.mcp.json                          solo si eligió conectores; llaves como ${VAR}; type explícito
+.mcp.json                          solo si eligió un conector para el proyecto; llaves como ${VAR}; type explícito
 memoria/voz.md marca.md metas.md bitacora.md aprendizajes.md
 memoria/pilares.md pruebas.md circulo.md lexico.json
 memoria/huella.json                solo si pegó textos suyos; lo escribe huella.mjs (paso 4b)
@@ -45,7 +45,7 @@ env.example                        vacío y comentado: de dónde sale cada llave
   misma guardia (la del plugin y esta) no hace daño. Además pone valores sanos: modo normal, el modo
   «saltarse permisos» apagado, `.env` negado y permiso explícito para `git push` y `curl`. Nunca `allow` amplios
   (`Bash(*)`, `Write(*)`) ni `bypassPermissions`.
-- **`.mcp.json`**: solo si eligió conectores. Ver [conectores.md](conectores.md).
+- **`.mcp.json`**: solo si eligió un conector para el proyecto (no si Zernio viene de su cuenta de Claude). Ver [conectores.md](conectores.md).
 - **`memoria/`**: la memoria del agente. `voz` (cómo suena), `marca` (qué es el negocio), `metas` (qué empuja y cómo
   se mide, y el ritmo), `bitacora` (qué se hizo y cómo le fue), `aprendizajes` (lo que ya sabemos, con evidencia),
   `pilares` (los 2 a 4 temas y los ya tratados), `pruebas` (hechos con número y su recibo: el único lugar del que

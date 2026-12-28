@@ -58,8 +58,9 @@ Lee `memoria/bitacora.md`, `memoria/aprendizajes.md`, `memoria/metas.md` y las r
 - **Pegadas o exportadas:** pídelas si no las trae: «Pégame los números de tus últimas piezas o el export de las
   estadísticas de tus publicaciones en LinkedIn (botón de exportar)». Guárdalas tal cual en
   `trabajo/<AAAA-MM-DD>-evolucion/datos.md` con su fecha y fuente.
-- **Conector:** si hay uno en `.mcp.json` que lee métricas, úsalo solo para leer y anota «conector <nombre>,
-  consultado <fecha>».
+- **Conector:** si hay uno en `.mcp.json` o en la sesión (herramientas con «zernio» en el nombre) que lee métricas, úsalo
+  solo para leer y anota «conector <nombre>, consultado <fecha>». En un perfil personal, Zernio trae los números de
+  cada post que salió por ahí y de los que importes por su enlace, uno por uno; los demás se piden pegados o exportados.
 Si no hay `memoria/` (no hay agente), dilo y ofrece `empezar`.
 **Listo cuando** tienes cada pieza de la bitácora con su resultado y su fuente, o sabes cuáles no tienen datos.
 

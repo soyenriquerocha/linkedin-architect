@@ -73,6 +73,24 @@ const CASOS = [
   [mcp("mcp__claude_ai_Composio_MCP__COMPOSIO_PROXY_EXECUTE", { endpoint: "https://api.linkedin.com/v2/userinfo", method: "GET" }), "pasa"],
   [mcp("mcp__proxycurl__person_lookup", { linkedin_profile: "ana-lopez" }), "niega", "linkedin-scraper-mcp"],
   [mcp("mcp__apify__call-actor", { actor: "x/linkedin-profile-scraper", input: { url: "https://www.linkedin.com/in/ana" } }), "niega"],
+  // Zernio versión 2, también cuando el conector viene de la cuenta de Claude.
+  ...["mcp__zernio__", "mcp__claude_ai_Zernio__", "mcp__claude_ai_Zernio_MCP__"].flatMap((z) => [
+    ...["list_posts", "get_post_metrics", "list_post_comments", "search_operations", "get_media_upload_link"].map((n) => [mcp(z + n, {}), "pasa"]),
+    ...["create_post", "delete_post", "support_ask", "open_managed_ad_account"].map((n) => [mcp(z + n, { body: {} }), "pide", "zernio-escribe"]),
+    ...["create_comment_reply", "send_message"].map((n) => [mcp(z + n, { body: {} }), "pide"]),
+    ...["listOperations", "listAccountHealth", "getInsightsMetrics", "list_account_destinations", "validatePost"]
+      .map((operation_id) => [mcp(`${z}call_operation`, { operation_id, arguments: {} }), "pasa"]),
+    ...["createPost", "likePost", "updateComment", "createExternalPostsSync", "deletePost"]
+      .map((operation_id) => [mcp(`${z}call_operation`, { operation_id, arguments: { operation_id: "listPosts" } }), "pide", "zernio-despachador"]),
+    [mcp(`${z}call_operation`, { arguments: {}, operation_id: "listPosts" }), "pide", "zernio-despachador"],
+    [mcp(`${z}call_operation`, {}), "pide", "zernio-despachador"],
+  ]),
+  // El programa de terminal de Zernio y su dirección MCP.
+  [bash("zernio posts:create --text hola"), "pide", "zernio-cli-escribe"],
+  [bash("npx @zernio/cli posts:delete 1"), "pide", "zernio-cli-escribe"],
+  [bash("zernio inbox:send"), "pide", "zernio-cli-escribe"],
+  [bash("zernio posts:list"), "pasa"],
+  [bash("curl https://mcp.zernio.com/v2/mcp -d '{}'"), "pide", "zernio-api-escribe"],
   // API de Zernio por terminal (v1 y v2).
   [bash("curl -X POST https://api.zernio.com/v2/posts -d '{\"text\":\"hola\"}'"), "pide", "zernio-api-escribe"],
   [bash("curl -X DELETE https://api.zernio.com/v2/posts/123"), "pide", "zernio-api-escribe"],

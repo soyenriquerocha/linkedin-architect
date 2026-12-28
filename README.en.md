@@ -117,7 +117,7 @@ CLAUDE.md                           who you are, what your agent does, its rules
 .claude/rules/terceros.md           what gets saved about other people (little) and that you send everything
 .claude/settings.json               sane permissions and the guard: no skipping permissions, .env blocked
 .claude/hooks/guardia.mjs           a copy of the guard, so your agent stays protected without the plugin
-.mcp.json                           only if you connect tools; your keys stay in .env
+.mcp.json                           only if you connect a tool in this folder; your keys stay in .env
 memoria/                            voice, brand, goals, log, learnings, pillars, proof, circle,
                                     lexico.json (and huella.json if you paste your own texts)
 trabajo/                            each delivery in its own dated folder, with its recibo.md
@@ -182,7 +182,10 @@ numbers on its own, you can connect a tool:
 | Connector | What for | Key |
 |---|---|---|
 | None (default) | You copy and paste; you upload your export | — |
-| Zernio (optional) | Schedule posts and read your numbers from the agent, always with your "yes" | Sign in with `/mcp`, or `ZERNIO_API_KEY` |
+| Zernio (recommended to connect) | Schedule posts with your "yes", and read the numbers and comments of what went out through it | None: you add it to your Claude account and sign in. Optional: `ZERNIO_API_KEY` |
+
+To connect Zernio: open your account there, connect your LinkedIn, [add it to Claude with this link](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Zernio&connectorUrl=https%3A%2F%2Fmcp.zernio.com%2Fv2%2Fmcp)
+and restart Claude Code. It can't read private messages: LinkedIn doesn't give them to other apps.
 
 `env.example` says where each key comes from. Copy it as `.env` and fill it in yourself.
 
